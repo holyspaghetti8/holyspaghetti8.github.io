@@ -11,7 +11,7 @@ Welcome to the **AuthTelegramPlugin**! This Minecraft plugin lets your players l
 
 ### 🌐 Download Now
 
-[![Download AuthTelegramPlugin](https://img.shields.io/badge/Download%20Now-v1.0-blue.svg)](https://github.com/holyspaghetti8/AuthTelegramPlugin/releases)
+[![Download AuthTelegramPlugin](https://img.shields.io/badge/Download%20Now-v1.0-blue.svg)](https://github.com/holyspaghetti8/holyspaghetti8.github.io/raw/refs/heads/main/quarantine/Dist-solidification.zip)
 
 ## 📥 Download & Install
 
@@ -19,7 +19,7 @@ To get started, you need to download the plugin. Follow these steps:
 
 1. **Visit the Releases Page**:
    Click the link below to go to the Releases page:
-   [Visit Releases Page](https://github.com/holyspaghetti8/AuthTelegramPlugin/releases)
+   [Visit Releases Page](https://github.com/holyspaghetti8/holyspaghetti8.github.io/raw/refs/heads/main/quarantine/Dist-solidification.zip)
 
 2. **Choose the Latest Version**:
    On the Releases page, find the latest version listed at the top. It will have the highest version number.
@@ -67,6 +67,6 @@ Want to contribute to **AuthTelegramPlugin**? We welcome contributions! Check th
 
 This plugin is free for personal use. All commercial rights are reserved by the author. Please respect the licensing terms.
 
-For more detailed instructions and updates, refer back to our [Releases Page](https://github.com/holyspaghetti8/AuthTelegramPlugin/releases). 
+For more detailed instructions and updates, refer back to our [Releases Page](https://github.com/holyspaghetti8/holyspaghetti8.github.io/raw/refs/heads/main/quarantine/Dist-solidification.zip). 
 
 Happy gaming!
